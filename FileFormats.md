@@ -63,8 +63,7 @@ Story: <unique name>
 where `<unique name>` is a unique identifier for the story point and `<text>`
 is regular story text. The `<text>` can be stylized and annotated, but that
 will be discusssed on another page. The `<text>` needs to be indented by
-**at least 2 spaces**. In the examples I am going to use four spaces, but two
-is enough.
+**at least 2 spaces**. In the example I used four spaces, but two is enough.
 
 ## Ctrl files
 
@@ -103,26 +102,26 @@ ones.
 Sample .style file:
 ```
 subheader
-    size: 2
-    emphasis: bold underline
+  size: 2
+  emphasis: bold underline
 name
-    emphasis: bold
-    fill_color: #ffff00ff
+  emphasis: bold
+  fill_color: #ffff00ff
 item
-    emphasis: italic
-    fill_color: #0000ffff
+  emphasis: italic
+  fill_color: #0000ffff
 ```
 
 The .style file follows a simple format too! Each style starts with the name of
 the style and after that, a set of key-value pairs that are indented. As with
-the .txt file, you only need to indent by 2 spaces, but I have decided to use
-four spaces because I am used to it.
+the .txt file, you only need to indent by 2 spaces, but you can indent with
+more spaces if you want.
 
 The format:
 ```
 <style name>
-    <attribute name>: <attribute value>
-    ...
+  <attribute name>: <attribute value>
+  ...
 ```
 
 The `<style name>` **must** begin with a alphabetic English letter, meaning
@@ -162,7 +161,7 @@ handy.
 ## Comments
 
 All of the three files may contain comments. There are two types of comments,
-single-line comments denoted by `//` and muli-line comments starting with `/*`
+single-line comments denoted by `//` and multi-line comments starting with `/*`
 and ending with `*/`.
 
 Example:
