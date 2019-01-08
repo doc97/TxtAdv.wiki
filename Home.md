@@ -9,6 +9,6 @@ will take a look at how you can structure your story and how to control it.
 
 - Getting Started
 - [Files & Formats](https://github.com/doc97/TxtAdv/wiki/FileFormats)
-- Text Markup (Coming Soon!)
+- [Text Markup](https://github.com/doc97/TxtAdv/wiki/TextMarkup)
 - How To Structure Your Story (Coming Soon!)
 - Controlling The Story (Coming Soon!)
