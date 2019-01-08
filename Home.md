@@ -8,7 +8,7 @@ to life. Next, you will learn how to write and stylize your text. After that we
 will take a look at how you can structure your story and how to control it.
 
 - Getting Started
-- [Files & Formats](https://github.com/doc97/TxtAdv/wiki/FileFormats.md)
+- [Files & Formats](https://github.com/doc97/TxtAdv/wiki/FileFormats)
 - Text Markup (Coming Soon!)
 - How To Structure Your Story (Coming Soon!)
 - Controlling The Story (Coming Soon!)
